@@ -1,0 +1,48 @@
+html, body { margin: 0; background: #0b0b0c; overflow: hidden; }
+.studio { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Inter', sans-serif; color: #fff; cursor: none;
+  background: radial-gradient(80% 50% at 30% 45%, #1f1d1b 0%, #0b0b0c 70%); }
+.studio * { cursor: none !important; }
+
+.hook { position: absolute; top: 80px; left: 0; right: 0; text-align: center; font-size: 64px; line-height: 1.08; font-weight: 600; letter-spacing: -1.5px; }
+.hook b { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; font-size: 78px; color: #f0661d; }
+
+.desk { position: absolute; top: 320px; left: 40px; right: 0; height: 1360px; display: flex; gap: 34px; }
+
+/* iPhone 17 Pro : écran 390x844 pt affiché à 1.4615x = 570x1233 px */
+.phone { position: relative; flex: 0 0 auto; width: 600px; height: 1263px; border-radius: 96px; padding: 5px;
+  background: linear-gradient(135deg, #8e9096 0%, #d7d9de 18%, #6c6e73 40%, #b9bbc0 62%, #55575c 85%, #a4a6ab 100%);
+  box-shadow: 0 50px 120px #000d, 0 0 0 1px #00000080, inset 0 0 0 1px #ffffff40; }
+.bezel { width: 100%; height: 100%; border-radius: 91px; background: #050505; padding: 10px; box-shadow: inset 0 0 0 1.5px #1c1c1e; }
+.screen-wrap { position: relative; width: 390px; height: 844px; transform: scale(1.4615); transform-origin: 0 0; border-radius: 55px; overflow: hidden; }
+.btn { position: absolute; width: 5px; border-radius: 2px; background: linear-gradient(90deg, #5a5c61, #c4c6cb, #6a6c71); }
+.btn.action { left: -4px; top: 210px; height: 50px; }
+.btn.vol-up { left: -4px; top: 300px; height: 90px; }
+.btn.vol-down { left: -4px; top: 410px; height: 90px; }
+.btn.power { right: -4px; top: 330px; height: 140px; }
+.btn.camera { right: -3px; top: 660px; height: 80px; width: 4px; opacity: .8; }
+/* Dynamic Island 126x37 pt, à 11 pt du haut */
+.island { position: absolute; z-index: 20; top: 11px; left: 50%; width: 126px; height: 37px; margin-left: -63px; border-radius: 19px; background: #000; }
+.island i { position: absolute; right: 12px; top: 12px; width: 13px; height: 13px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #2d3a55 0%, #0b0e16 55%, #000 100%); box-shadow: 0 0 0 1px #111; }
+.statusbar { position: absolute; z-index: 20; top: 0; left: 0; right: 0; height: 54px; display: flex; align-items: center; justify-content: space-between;
+  padding: 3px 30px 0 46px; color: #000; font: 600 17px/1 'Inter', -apple-system, sans-serif; letter-spacing: -.2px; pointer-events: none; }
+.statusbar .icons { display: flex; align-items: center; gap: 6px; } .statusbar svg { fill: currentColor; }
+.home-indicator { position: absolute; z-index: 20; bottom: 8px; left: 50%; width: 139px; height: 5px; margin-left: -69.5px; border-radius: 3px; background: #000; opacity: .85; pointer-events: none; }
+
+.code { flex: 1; background: #16161a; border-radius: 22px 0 0 22px; overflow: hidden; border: 1px solid #2a2a2f; border-right: 0; display: flex; flex-direction: column; }
+.tabs { display: flex; gap: 2px; background: #101013; padding: 14px 14px 0; }
+.tab { font: 500 17px 'JetBrains Mono', monospace; color: #7d7d86; padding: 10px 16px; border-radius: 10px 10px 0 0; }
+.tab.on { background: #16161a; color: #e6e6ea; box-shadow: inset 0 2px 0 #5aa2ff; }
+.lines { flex: 1; overflow: hidden; padding: 18px 0; }
+.ln { display: flex; gap: 14px; font: 400 16.5px/26.4px 'JetBrains Mono', monospace; white-space: pre; color: #cfd1d8; padding-left: 10px; }
+.ln em { font-style: normal; color: #55555e; width: 34px; text-align: right; flex: 0 0 auto; }
+.ln.on { background: #ffffff0d; }
+.ln.on em { color: #e6e6ea; }
+.ln .k { color: #c792ea; } .ln .s { color: #c3e88d; } .ln .n { color: #f78c6c; } .ln .f { color: #82aaff; } .ln .c { color: #676e95; font-style: italic; }
+
+.cta-reel { position: absolute; bottom: 110px; left: 0; right: 0; text-align: center; font-size: 46px; line-height: 1.2; font-weight: 500; }
+.cta-reel b { color: #f0661d; }
+
+.cursor { position: fixed; left: -4px; top: -3px; z-index: 99; pointer-events: none; transition: transform .02s linear; filter: drop-shadow(0 3px 6px #0008); }
+.ripple { position: fixed; z-index: 98; width: 70px; height: 70px; margin: -35px 0 0 -35px; border-radius: 50%; background: #fff5; pointer-events: none; animation: rip .5s ease-out forwards; }
+@keyframes rip { from { transform: scale(.2); opacity: 1 } to { transform: scale(1.2); opacity: 0 } }
